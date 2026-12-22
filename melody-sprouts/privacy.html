@@ -47,24 +47,25 @@
 
   <h3>Summary</h3>
   <ul>
-    <li>There is no sign-up and no account, and we do not run our own servers. We do not collect any personal data ourselves.</li>
+    <li>There is no sign-up and no account of our own, and we do not run our own servers. We do not collect any personal data ourselves.</li>
     <li>Your progress, coins, settings and Mini Concert recordings are stored only on your device. The songs play offline.</li>
     <li>Children under 13, and anyone who skips the age question, never see ads, and the ads SDK is not started for them.</li>
     <li>Ads from Google AdMob are shown only to players who say they are 13 or older <em>and</em> choose <em>Allow ads</em>. These ads are not personalised, and the app does not access the advertising ID.</li>
+    <li>Players 13 or older can choose to sign in to Google Play Games. Only then is their total score sent to the Play Games leaderboard, where others see it with their Play Games profile. Children never see the leaderboard.</li>
     <li>The full version and the optional extras are one-time purchases handled entirely by Google Play. We never see your payment details.</li>
     <li>The app does not use the microphone, camera, contacts or location permission.</li>
   </ul>
 
   <h3>Information stored on your device</h3>
   <p>The app keeps your song progress, flowers, badges, scores and coins, the songs you unlocked, your language and sound settings,
-  your garden, instrument and keyboard choices, your answer to <em>Allow ads</em>, which purchases you own,
+  your garden, instrument and keyboard choices, your answer to <em>Allow ads</em>, whether you chose the Play Games leaderboard, which purchases you own,
   and your Mini Concert recordings in the app's private storage on your device.
   A Mini Concert recording contains only the game keys you pressed and their timing. No sound is recorded from the microphone.
   This information is never sent to us. It is deleted when you clear the app's data or uninstall the app.</p>
 
   <h3>Age question</h3>
-  <p>If ads are enabled in the build, the app asks for the player's age once per session, in a neutral way. The answer is used only during that session
-  to decide whether ads may be offered. It is not saved and is not sent anywhere.</p>
+  <p>The app asks for the player's age once per session, in a neutral way. The answer is used only during that session
+  to decide whether ads and the Play Games leaderboard may be offered. It is not saved and is not sent anywhere.</p>
 
   <h3>Advertising (Google AdMob)</h3>
   <p>Ads are shown only to players who entered an age of 13 or older and chose <em>Allow ads</em>. They are never shown to younger players,
@@ -84,6 +85,20 @@
   See <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>
   and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
+  <h3>Leaderboard (Google Play Games)</h3>
+  <p>The <em>Leaderboard</em> button on the home screen is shown only to players who entered an age of 13 or older. It is optional, and the game can be played fully without it.
+  Until a player taps it, the app does not start the Play Games SDK and sends nothing to Play Games. Younger players and players who skipped the age question never see it,
+  and the Play Games SDK is never started for them.</p>
+  <p>When you tap <em>Leaderboard</em>, the app signs you in to Google Play Games (Google may show its own sign-in screen) and sends your total score:
+  the sum of your best score on each song, so replaying a song does not raise it. After that, the app signs you in again silently in later sessions
+  and sends the new total when you finish a song. The total is shown on the leaderboard together with your Play Games profile name and avatar, so other players can see it.
+  If you are not signed in, no score is sent.</p>
+  <p>Play Games is a Google service, and your profile and scores are handled under the
+  <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can change who sees your profile, or delete your
+  Play Games data, in the Google Play Games settings.
+  The Play Games SDK also sends diagnostics and usage data to Google so Google can keep the service stable, as described in
+  <a href="https://developer.android.com/games/pgs/data-collection">Play Games Services data collection</a>.</p>
+
   <h3>In-app purchases (Google Play)</h3>
   <p>The full version (all 60 songs, the left-hand keyboard and no ads) and the optional extras (garden themes, instruments, Mini Concert,
   classic keys, frog accessories, friends and scenes) are one-time purchases made through Google Play.
@@ -97,19 +112,21 @@
     <li><strong>Ads:</strong> choose <em>Continue without ads</em>, or change your choice later in <em>Settings → Advertising preferences</em>. Buying the full version removes ads.</li>
     <li><strong>Consent (EEA, UK, Switzerland and some US states):</strong> before any ad is requested, Google's consent form asks whether Google may use your data.
     If you decline, you may still see limited ads. You can change your choice at any time with <em>Privacy choices</em> in <em>Settings → Advertising preferences</em>.</li>
+    <li><strong>Leaderboard:</strong> using it is optional. <em>Settings → Stop sending scores to the leaderboard</em> stops the app from signing in and sending scores.
+    Scores already sent stay with Google until you delete them in the Google Play Games settings.</li>
     <li><strong>Local data:</strong> clearing the app's data or uninstalling the app removes everything the app stored on your device.
     Purchases stay with your Google account and can be restored with <em>Restore purchases</em> in the app's <em>Shop</em>.</li>
   </ul>
 
   <h3>Children</h3>
   <p>Melody Sprouts is made for young children as well as older players. We do not collect personal information from anyone, including children.
-  For players under 13, or players whose age is unknown, the app does not start the ads SDK and does not request ads.
+  For players under 13, or players whose age is unknown, the app does not start the ads SDK or the Play Games SDK, does not request ads and does not show the leaderboard.
   The only online service the app uses for them is Google Play, to check and restore purchases. If you believe a child's information has been handled
   in a way this policy does not describe, please contact us.</p>
 
   <h3>Your rights</h3>
   <p>Depending on where you live (for example under the GDPR in the EU or KVKK in Türkiye), you may have the right to access, correct or delete personal data
-  and to object to its processing. We do not hold personal data about you ourselves; requests about advertising data are best directed to Google through the links above.
+  and to object to its processing. We do not hold personal data about you ourselves; requests about advertising or Play Games data are best directed to Google through the links above.
   You can contact us with any question.</p>
 
   <h3>Changes to this policy</h3>
@@ -128,24 +145,25 @@
 
   <h3>Özet</h3>
   <ul>
-    <li>Üyelik veya hesap yoktur; kendi sunucumuzu çalıştırmıyoruz. Kendimiz hiçbir kişisel veri toplamayız.</li>
+    <li>Bize ait bir üyelik veya hesap yoktur; kendi sunucumuzu çalıştırmıyoruz. Kendimiz hiçbir kişisel veri toplamayız.</li>
     <li>İlerlemeniz, jetonlarınız, ayarlarınız ve Mini Konser kayıtlarınız yalnızca cihazınızda saklanır. Şarkılar internetsiz çalar.</li>
     <li>13 yaşından küçükler ve yaş sorusunu atlayanlar hiç reklam görmez; reklam SDK'sı onlar için başlatılmaz.</li>
     <li>Google AdMob reklamları yalnızca 13 yaş veya üzerinde olduğunu söyleyen <em>ve</em> <em>Reklamlara izin ver</em> seçeneğini seçen oyunculara gösterilir. Bu reklamlar kişiselleştirilmez ve uygulama reklam kimliğine erişmez.</li>
+    <li>13 yaş veya üzerindeki oyuncular isterse Google Play Games'te oturum açabilir. Yalnızca bu durumda toplam puanları Play Games skor tablosuna gönderilir ve diğer oyuncular bunu Play Games profiliyle birlikte görür. Çocuklar skor tablosunu hiç görmez.</li>
     <li>Tam sürüm ve isteğe bağlı ekler, tamamen Google Play üzerinden yapılan tek seferlik satın almalardır. Ödeme bilgilerinizi hiçbir zaman görmeyiz.</li>
     <li>Uygulama mikrofon, kamera, kişiler veya konum izni kullanmaz.</li>
   </ul>
 
   <h3>Cihazınızda saklanan bilgiler</h3>
   <p>Uygulama şarkı ilerlemenizi, çiçeklerinizi, rozetlerinizi, skorlarınızı ve jetonlarınızı, açtığınız şarkıları, dil ve ses ayarlarınızı,
-  bahçe, çalgı ve klavye seçimlerinizi, <em>Reklamlara izin ver</em> yanıtınızı, hangi satın almalara sahip olduğunuzu
+  bahçe, çalgı ve klavye seçimlerinizi, <em>Reklamlara izin ver</em> yanıtınızı, Play Games skor tablosunu seçip seçmediğinizi, hangi satın almalara sahip olduğunuzu
   ve Mini Konser kayıtlarınızı cihazınızdaki uygulamaya özel depolamada tutar.
   Bir Mini Konser kaydı yalnızca basılan oyun tuşlarını ve zamanlamalarını içerir; mikrofondan ses kaydedilmez.
   Bu bilgiler bize hiçbir zaman gönderilmez. Uygulama verilerini temizlediğinizde ya da uygulamayı kaldırdığınızda silinir.</p>
 
   <h3>Yaş sorusu</h3>
-  <p>Derlemede reklamlar açıksa uygulama her oturumda bir kez, yönlendirmeden oyuncunun yaşını sorar. Yanıt yalnızca o oturum boyunca
-  reklam önerilip önerilemeyeceğine karar vermek için kullanılır. Kaydedilmez ve hiçbir yere gönderilmez.</p>
+  <p>Uygulama her oturumda bir kez, yönlendirmeden oyuncunun yaşını sorar. Yanıt yalnızca o oturum boyunca
+  reklamların ve Play Games skor tablosunun sunulup sunulamayacağına karar vermek için kullanılır. Kaydedilmez ve hiçbir yere gönderilmez.</p>
 
   <h3>Reklamlar (Google AdMob)</h3>
   <p>Reklamlar yalnızca 13 veya daha büyük bir yaş giren ve <em>Reklamlara izin ver</em> seçeneğini seçen oyunculara gösterilir. Daha küçük oyunculara,
@@ -165,6 +183,19 @@
   Ayrıntılar için <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google, hizmetlerini kullanan site ve uygulamalardaki bilgileri nasıl kullanır</a>
   ve <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a> sayfalarına bakabilirsiniz.</p>
 
+  <h3>Skor tablosu (Google Play Games)</h3>
+  <p>Ana ekrandaki <em>Skor tablosu</em> düğmesi yalnızca 13 veya daha büyük bir yaş giren oyunculara gösterilir. İsteğe bağlıdır; oyunun tamamı onsuz oynanabilir.
+  Oyuncu bu düğmeye dokunana kadar uygulama Play Games SDK'sını başlatmaz ve Play Games'e hiçbir şey göndermez. Daha küçük oyuncular ve yaş sorusunu atlayanlar
+  bu düğmeyi hiç görmez; Play Games SDK'sı onlar için hiçbir zaman başlatılmaz.</p>
+  <p><em>Skor tablosu</em> düğmesine dokunduğunuzda uygulama sizi Google Play Games'te oturum açtırır (Google kendi oturum açma ekranını gösterebilir) ve toplam puanınızı gönderir:
+  bu, her şarkıdaki en iyi puanınızın toplamıdır; bir şarkıyı yeniden çalmak toplamı artırmaz. Sonraki oturumlarda uygulama sizi sessizce yeniden oturum açtırır
+  ve bir şarkıyı bitirdiğinizde yeni toplamı gönderir. Toplam puanınız, Play Games profil adınız ve avatarınızla birlikte skor tablosunda gösterilir ve diğer oyuncular tarafından görülebilir.
+  Oturum açmadıysanız hiçbir puan gönderilmez.</p>
+  <p>Play Games bir Google hizmetidir; profiliniz ve puanlarınız <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a>'na
+  göre işlenir. Profilinizi kimlerin görebileceğini değiştirebilir ya da Play Games verilerinizi Google Play Games ayarlarından silebilirsiniz.
+  Play Games SDK'sı, Google'ın hizmeti kararlı tutabilmesi için Google'a tanılama ve kullanım verileri de gönderir; ayrıntılar
+  <a href="https://developer.android.com/games/pgs/data-collection">Play Games Hizmetleri veri toplama</a> sayfasındadır.</p>
+
   <h3>Uygulama içi satın almalar (Google Play)</h3>
   <p>Tam sürüm (60 şarkının tamamı, sol el klavyesi ve reklamsız oynama) ile isteğe bağlı ekler (bahçe temaları, çalgılar, Mini Konser,
   klasik tuşlar, kurbağa aksesuarları, dostlar ve sahneler), Google Play üzerinden yapılan tek seferlik satın almalardır.
@@ -178,19 +209,21 @@
     <li><strong>Reklamlar:</strong> <em>Reklamsız devam et</em> seçeneğini seçebilir ya da seçiminizi daha sonra <em>Ayarlar → Reklam tercihleri</em> bölümünden değiştirebilirsiniz. Tam sürüm satın almak reklamları kaldırır.</li>
     <li><strong>Onay (AEA, Birleşik Krallık, İsviçre ve bazı ABD eyaletleri):</strong> herhangi bir reklam istenmeden önce Google'ın onay formu, Google'ın verilerinizi kullanıp kullanamayacağını sorar.
     İzin vermezseniz sınırlı reklamlar yine gösterilebilir. Bu seçimi <em>Ayarlar → Reklam tercihleri</em> bölümündeki <em>Gizlilik seçenekleri</em> düğmesiyle istediğiniz zaman değiştirebilirsiniz.</li>
+    <li><strong>Skor tablosu:</strong> kullanmak isteğe bağlıdır. <em>Ayarlar → Skor tablosuna puan göndermeyi durdur</em> seçeneği, uygulamanın oturum açmasını ve puan göndermesini durdurur.
+    Daha önce gönderilen puanlar, Google Play Games ayarlarından silene kadar Google'da kalır.</li>
     <li><strong>Cihazdaki veriler:</strong> uygulama verilerini temizlemek ya da uygulamayı kaldırmak, uygulamanın cihazınızda sakladığı her şeyi siler.
     Satın almalarınız Google hesabınızda kalır ve uygulamanın <em>Mağaza</em> ekranındaki <em>Satın alımları geri yükle</em> düğmesiyle geri getirilebilir.</li>
   </ul>
 
   <h3>Çocuklar</h3>
   <p>Melody Sprouts küçük çocuklar ve daha büyük oyuncular için yapılmıştır. Çocuklar dahil hiç kimseden kişisel bilgi toplamayız.
-  13 yaşından küçük ya da yaşı bilinmeyen oyuncular için uygulama reklam SDK'sını başlatmaz ve reklam istemez.
+  13 yaşından küçük ya da yaşı bilinmeyen oyuncular için uygulama reklam SDK'sını ve Play Games SDK'sını başlatmaz, reklam istemez ve skor tablosunu göstermez.
   Onlar için kullanılan tek çevrimiçi hizmet, satın almaları kontrol etmek ve geri yüklemek için Google Play'dir. Bir çocuğun bilgilerinin bu politikada
   açıklanmayan bir şekilde işlendiğini düşünüyorsanız lütfen bize yazın.</p>
 
   <h3>Haklarınız</h3>
   <p>6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve AB'deki GDPR gibi düzenlemeler kapsamında kişisel verilerinize erişme, düzeltilmesini
-  veya silinmesini isteme ve işlenmesine itiraz etme haklarınız olabilir. Hakkınızda kendimiz kişisel veri tutmayız; reklam verileriyle ilgili talepleri
+  veya silinmesini isteme ve işlenmesine itiraz etme haklarınız olabilir. Hakkınızda kendimiz kişisel veri tutmayız; reklam ve Play Games verileriyle ilgili talepleri
   yukarıdaki bağlantılar üzerinden Google'a iletmeniz en doğrusudur. Her türlü sorunuz için bize yazabilirsiniz.</p>
 
   <h3>Bu politikadaki değişiklikler</h3>
